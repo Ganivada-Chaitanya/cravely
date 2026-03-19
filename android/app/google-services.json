@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "554558074024",
+    "project_id": "cravely-mvp",
+    "storage_bucket": "cravely-mvp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554558074024:android:cbf14d337caf48150b269d",
+        "android_client_info": {
+          "package_name": "com.example.cravely"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "554558074024-g5qtbc8fvu4jasql6rcce04scvkqn232.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cravely",
+            "certificate_hash": "d8baeac10a06dc7fcb4b34d5c317e2319be7d67b"
+          }
+        },
+        {
+          "client_id": "554558074024-l5fbr0mgglhg29qfobgj7eglo7ro2545.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjT0WFzHAOvZohnM7gxYmA5piQmJkjuGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "554558074024-l5fbr0mgglhg29qfobgj7eglo7ro2545.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "554558074024-gdpnhqa8h6qbfmc2kdgn9monbi2sf4iv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cravely"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
